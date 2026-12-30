@@ -1,0 +1,27 @@
+/* Approval-aware status on Press Center dashboard rows. */
+.hmcp-dash-row .hpmp-desk-next {
+	display: inline-flex;
+	align-items: center;
+	min-height: 36px;
+	margin: 8px 0 0;
+	padding: 7px 12px;
+	border: 1px solid #bacad6;
+	border-radius: 4px;
+	background: #fff;
+	color: #244961;
+	font-size: 13px;
+	font-weight: 750;
+	text-underline-offset: 3px;
+}
+.hmcp-dash-row .hmcp-status-approved {
+	color: #216044;
+}
+.hmcp-dash-row .hmcp-status-needs-verification {
+	color: #88581f;
+}
+@media (max-width: 650px) {
+	.hmcp-dash-row .hpmp-desk-next {
+		max-width: 100%;
+		white-space: normal;
+	}
+}

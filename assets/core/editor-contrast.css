@@ -1,0 +1,26 @@
+/* Readable Classic Editor text for Press Desk releases in wp-admin. */
+/* Classic Editor: Code / Text tab */
+body.wp-admin textarea#content,
+body.wp-admin #content.wp-editor-area,
+body.wp-admin #wp-content-editor-container textarea,
+body.wp-admin .wp-editor-area {
+	color: #1d2327 !important;
+	-webkit-text-fill-color: #1d2327 !important;
+	background: #ffffff !important;
+	caret-color: #1d2327 !important;
+}
+
+/* Editor surface */
+body.wp-admin #wp-content-editor-container,
+body.wp-admin #wp-content-wrap,
+body.wp-admin .wp-editor-container {
+	background-color: #ffffff !important;
+}
+
+/* Selection remains visible */
+body.wp-admin textarea#content::selection,
+body.wp-admin .wp-editor-area::selection {
+	background: #b9d6ff !important;
+	color: #172333 !important;
+	-webkit-text-fill-color: #172333 !important;
+}

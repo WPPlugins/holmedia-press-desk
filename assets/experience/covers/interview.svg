@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Abstract editorial art: INTERVIEWS">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#283d52"/><stop offset="1" stop-color="#0c1e33"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<rect x="31" y="31" width="738" height="438" rx="5" fill="none" stroke="#fff" stroke-opacity=".15" stroke-width="1"/>
+<circle cx="626" cy="262" r="58" stroke="#cbaf91" stroke-opacity="0.64" stroke-width="3" fill="none"/><circle cx="626" cy="262" r="94" stroke="#cbaf91" stroke-opacity="0.53" stroke-width="3" fill="none"/><circle cx="626" cy="262" r="130" stroke="#cbaf91" stroke-opacity="0.42" stroke-width="3" fill="none"/><circle cx="626" cy="262" r="166" stroke="#cbaf91" stroke-opacity="0.31" stroke-width="3" fill="none"/><circle cx="626" cy="262" r="202" stroke="#cbaf91" stroke-opacity="0.20" stroke-width="3" fill="none"/>
+<rect x="43" y="388" width="315" height="89" fill="#283d52" fill-opacity=".92"/>
+<path d="M44 390 H134" stroke="#cbaf91" stroke-width="6"/>
+<text x="44" y="425" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" letter-spacing="1">INTERVIEWS</text>
+<text x="44" y="451" fill="#cbaf91" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2.1">PEOPLE &amp; IDEAS</text>
+<text x="47" y="66" fill="#ffffff" opacity=".60" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="2.8">HOLMEDIA / EDITORIAL RECORD</text>
+</svg>
